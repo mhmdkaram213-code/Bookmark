@@ -1,0 +1,54 @@
+body{
+    background-color: #f7ecde;
+}
+h1{
+    font-family: "Pacifico", cursive;
+    font-size: 50px;
+    color: #352e28;
+    isolation: isolate;
+}
+h1::after{
+    content: '';
+    width: 270px;
+    height: 25%;
+    background-color:#FEC261;
+    position: absolute;
+    left: 50%;
+    bottom: 25px;
+    transform: translate(-50%);
+    z-index: -1;
+}
+h2{
+    font-family: "Righteous", cursive;;
+    font-size: 25px;
+    color:  #3ca55c;
+}
+.two{
+    color:#b5ac49;
+}
+.one{
+    color:#3ca55c;
+}
+.btn-submit{
+    background-color: #d1512d;
+}
+.btn-submit:hover{
+    background-color: #bb4120;
+}
+.style{
+    border-style: dotted !important;
+    border-right: 0 !important;
+    border-left: 0 !important;
+}    
+.btn-visit{
+    background-color: #9eb23b !important;
+}
+input:focus {
+  border-color: #d1512d !important;
+  box-shadow: 0 0 0 0.25rem rgba(209, 81, 45, 0.25) !important;
+  outline: none !important;
+}
+.cartona{
+    width: 78%;
+    margin: auto;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>js session 1</title>
+</head>
+<body>
+    <div class="container p-5">
+        <h1 class="text-success text-center">Crud System</h1>
+        <label for="productName">Product Name</label>
+        <input oninput="validAllInput(this)" type="text" class="form-control mb-2" id="productName">
+        <div  class="d-none alert alert-danger"><p> Name mast start with capital letter min 3 max 5</p></div>
+        <label for="productPrice">Product Price</label>
+        <input oninput="validAllInput(this)" type="number" class="form-control mb-2" id="productPrice">
+        <div  class="d-none alert alert-danger"><p> Price mast min 10000 max 90000</p></div>
+        <label for="productImage">Product Image</label>
+        <input multiple accept="image/*" type="file"  class="form-control mb-2" id="productImage">
+        <div class="d-none alert alert-danger"><p></p></div>
+        <label for="productCategory">Product Category</label>
+        <input oninput="validAllInput(this)" list="listCategory" type="text" class="form-control mb-2" id="productCategory">
+        <div class="d-none alert alert-danger"><p>  Category mast Tv or Screens or LaptopS or Mobiles</p></div>
+        <datalist id="listCategory">
+            <option value="TV"></option>
+            <option value="Screens"></option>
+            <option value="Laptop"></option>
+            <option value="Mobiles"></option>
+        </datalist>
+        <label for="productDesc">Product Description</label>
+        <textarea oninput="validAllInput(this)" class="form-control mb-2" id="productDesc"></textarea>
+        <div class="d-none alert alert-danger"><p> Desc mast start with letter min 6 max 20</p></div>
+        <button id="addBtn" onclick="addProduct()" class="btn btn-primary d-block mt-2">Add Product</button>
+        <button id="updateBtn" onclick="updateProduct()" class="btn btn-warning mt-2 d-none">Update Product</button>
+    </div>
+    <div class="w-75 m-auto">
+        <input type="text" oninput="searchProduct(this.value)" class="form-control w-75 m-auto mb-3" placeholder="Search Product">
+        <table class="table text-center">
+            <thead>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Image</th>
+                <th>Category</th>
+                <th>Desc</th>
+                <th>Update</th>
+                <th>Delete</th>
+            </thead>
+            <tbody id="tableData">
+            </tbody>
+        </table>
+    </div>
+    <script src="js/main.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
